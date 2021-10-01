@@ -9,7 +9,19 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Install [Git](https://git-scm.com/).
 * Install [Node.js](https://nodejs.org/en/).
 * Install [the Vue CLI](https://cli.vuejs.org/guide/installation.html)
-* Use Vue CLI to create a project. A recommend using the [GUI](https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui). Choose the _boilerplate_ option.
+* Use Vue CLI to create a project. I recommend using the [GUI](https://cli.vuejs.org/guide/creating-a-project.html#using-the-gui). 
+   Use the following choices in the first step:  
+   ![Vue Setup](../wiki/assets/vue_setup.png) 
+
+  Choose the _Vue 3_ option in the second step.
+  
+  ![Vue Templates](../wiki/assets/vue_options.png) 
+
+  After the project has been created. Go the to Plugins tab and add the Vue router. You will most likely need in later on to create pages in your application.
+
+  ![Vue Router](../wiki/assets/vue_router.png) 
+  
+  
 * Open the project in an IDE. I recommend [Visual Studio Code](https://code.visualstudio.com/)
 * Open a terminal and run `npm run serve` to start a server
 * Look at the project in browser
