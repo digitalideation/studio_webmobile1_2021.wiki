@@ -1,0 +1,14 @@
+# Your tasks
+## Integrate Mapbox into your Vue.js project
+* Install [mapbox-gl](https://docs.mapbox.com/mapbox-gl-js/api/) using the module bundler option.
+* Create a view in your project.
+* Import mapbox-gl in your view.
+* Create a [lifecycle hook](https://vuejs.org/v2/guide/instance.html#Instance-Lifecycle-Hooks) for `mounted` and intialize a map.
+* Create an [access token](https://blog.mapbox.com/url-restrictions-for-access-tokens-5f7f7eb90092) for your your Netlify url and for localhost.
+* Load a new stylesheet into your project.
+
+## Add a gpx-track to your map using Contentful
+* Extend a content type with a reference for a file where can put the gpx file.
+* Upload a gpx track file to your Contentful and link it in your content.
+* Display the track on your map using following [this guide](https://docs.mapbox.com/mapbox-gl-js/example/geojson-line/). You can use [this utility module](https://github.com/digitalideation/studio_webmobile1_2020/blob/master/vue-mapbox-sample-solution/src/modules/gpx-utilities.js) to extract the coordinates for Mapbox.
+* There is a [sample solution](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-mapbox-sample-solution).
