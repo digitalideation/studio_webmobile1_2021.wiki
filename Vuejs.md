@@ -14,7 +14,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
    ![Vue Setup](../wiki/assets/vue_setup.png) 
 
   Choose the _Vue 3_ option in the second step.
-  
+
   ![Vue Templates](../wiki/assets/vue_options.png) 
 
   After the project has been created. Go the to Plugins tab and add the Vue router. You will most likely need in later on to create pages in your application.
@@ -22,7 +22,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
   ![Vue Router](../wiki/assets/vue_router.png) 
   
   
-* Open the project in an IDE. I recommend [Visual Studio Code](https://code.visualstudio.com/)
+* Open the project in an IDE. I recommend [Visual Studio Code](https://code.visualstudio.com/). You may want to install the Vetur Vue extension to VS Code.
 * Open a terminal and run `npm run serve` to start a server
 * Look at the project in browser
 
@@ -40,7 +40,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Install contentful in your project `npm install -s contentful`. 
 * Create a [module](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) for Contentful where you create and export a contentful client.
 * Import the client into your Home view.
-* In your Home view, create a [lifecycle hook](https://v3.vuejs.org/guide/instance.html#lifecycle-hooks) for `ready` and get the data from Contentful to replace the harcoded data.
+* In your Home view, create a [lifecycle hook](https://v3.vuejs.org/guide/instance.html#lifecycle-hooks) for `mounted` and get the data from Contentful to replace the harcoded data.
 * Update your Commute component to work with the data from Contentful.
 * Also display the photos.
 * You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/vue-contentful-sample-solution).
