@@ -1,17 +1,17 @@
 <ul>
-  <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki">Start</a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Web-Maps">Web Maps</a>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki">Start</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Web-Maps">Web Maps</a>
    
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-mapbox">Styling Mapbox</a></li>
-      <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Mapbox-Studio-Add-Data">Mapbox Studio add Data</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Intro-mapbox">Styling Mapbox</a></li>
+      <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Mapbox-Studio-Add-Data">Mapbox Studio add Data</a></li>
     
  </li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Intro-contentful">Contentful</a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Vuejs">Vue.js JavaScript framework </a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Continuous-deployment-with-Netlify">Continuous Deployment with Netlify </a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Vuejs-and-mapbox">Vue.js and Mapbox </a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Project-architecture-and-setup">Project architecture and setup</a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Testing-the-project-on-a-mobile-device">Testing the project on a mobile device</a></li>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2020/wiki/Modern-javascript">Modern JavaScript ressources</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Intro-contentful">Contentful</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Vuejs">Vue.js JavaScript framework </a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Continuous-deployment-with-Netlify">Continuous Deployment with Netlify </a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Vuejs-and-mapbox">Vue.js and Mapbox </a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Project-architecture-and-setup">Project architecture and setup</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Testing-the-project-on-a-mobile-device">Testing the project on a mobile device</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Modern-javascript">Modern JavaScript ressources</a></li>
 </ul>

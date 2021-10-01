@@ -1,1 +1,1 @@
-Studio Web Mobile 1 – 2020 ©Digital Ideation, HSLU, Maria Husmann und Hanna Züllig
+Studio Web Mobile 1 – 2021 ©Digital Ideation, HSLU, Maria Husmann und Hanna Züllig
