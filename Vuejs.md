@@ -21,7 +21,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * Use [data properties](https://vuejs.org/v2/guide/instance.html#Data-and-Methods) on the Home view to pass person, start, and destination to the Commute component. Hardcode some sample data into the Home view.
 * Create at least two different commutes and display them. Here's how to render [lists](https://vuejs.org/v2/guide/list.html).
 * Push your project to Github.
-* You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-sample-solution).
+* You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/vue-sample-solution).
 
 
 ## Integrate Contentful
@@ -31,7 +31,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
 * In your Home view, create a [lifecycle hook](https://vuejs.org/v2/guide/instance.html#Instance-Lifecycle-Hooks) for `ready` and get the data from Contentful to replace the harcoded data.
 * Update your Commute component to work with the data from Contentful.
 * Also display the photos.
-* You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2020/tree/master/vue-contentful-sample-solution).
+* You can find a sample solution here [here](https://github.com/digitalideation/studio_webmobile1_2021/tree/master/vue-contentful-sample-solution).
 
 # Environment Variable (optional)
 If you don't want to publish your API keys on Github, you can look into using environemnt variables
