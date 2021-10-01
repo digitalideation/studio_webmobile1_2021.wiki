@@ -1,8 +1,8 @@
 # Your tasks
 ## Integrate Mapbox into your Vue.js project
 * Install [mapbox-gl](https://docs.mapbox.com/mapbox-gl-js/guides/install/) using the module bundler option.
-* Create a view in your project.
-* Import mapbox-gl in your view.
+* Create a new view in your project.
+* Import mapbox-gl in your view and load the css in the style section of your view.
 * Create a [lifecycle hook](https://v3.vuejs.org/guide/instance.html#lifecycle-hooks) for `mounted` and intialize a map.
 * Create an [access token](https://blog.mapbox.com/url-restrictions-for-access-tokens-5f7f7eb90092) for your your Netlify url and for localhost.
 * Load a new stylesheet into your project.
