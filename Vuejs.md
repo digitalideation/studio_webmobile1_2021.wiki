@@ -23,7 +23,7 @@ We are using the JavaScript framework [Vue.js](https://vuejs.org/) in this class
   
   
 * Open the project in an IDE. I recommend [Visual Studio Code](https://code.visualstudio.com/). You may want to install the Vetur Vue extension to VS Code.
-* Open a terminal and run `npm run serve` to start a server
+* There is a build step involved in Vue that translates the .vue file to a format that the browsers understand (html, css and js). Open a terminal and run `npm run serve` to start a development server that handles this translation and directly serves our content. Alternatively, you can run `npm run build`. This will produce the html, js and css files and puts them into a _dist_ folder. From there, you could serve them with a webserver of your choice.
 * Look at the project in browser
 
 ## Get to know Vue.js
