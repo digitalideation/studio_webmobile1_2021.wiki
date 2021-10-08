@@ -7,7 +7,7 @@ We use [Netlify](https://www.netlify.com/) to make our website public on the int
 ## Setup your project for continuous deployment with Netlify
 * Create an account. 
 * Create a new site from Git.
-* Connect your Github project and configure the build steps. So far, we have run the project with development server (`npm run serve`). To build the project for production you can run `npm run build`. This will produce optimized files (html, js). We need to run this command on Netlify, but you can also run it locally to test the process.
+* Connect your Github project and configure the build steps. So far, we have run the project with a development server (`npm run serve`). To build the project for production you can run `npm run build`. This will produce optimized files (html, js). We need to run this command on Netlify, but you can also run it locally to test the process.
 
  ![Netlify Configuration](../wiki/assets/netlify_config.png)
 
