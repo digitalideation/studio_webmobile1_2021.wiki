@@ -5,7 +5,7 @@
 * Import mapbox-gl in your view and load the css in the style section of your view.
 * Create a [lifecycle hook](https://v3.vuejs.org/guide/instance.html#lifecycle-hooks) for `mounted` and intialize a map.
 * Create an [access token](https://blog.mapbox.com/url-restrictions-for-access-tokens-5f7f7eb90092) for your your Netlify url and for localhost.
-* Load a new stylesheet into your project.
+* Create a new style in Mapbox and load the new stylesheet into your project.
 
 ## Add a gpx-track to your map using Contentful
 * Extend a content type with a reference for a file where can put the gpx file.
