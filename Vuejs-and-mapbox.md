@@ -16,3 +16,4 @@
 ## Optional: Create specific tokens for your local environment and the Netlify deployment.
 * Create an [access token](https://blog.mapbox.com/url-restrictions-for-access-tokens-5f7f7eb90092) for your Netlify url and one for localhost.
 * Use [environment variables](https://github.com/digitalideation/studio_webmobile1_2021/wiki/Vuejs#environment-variable-optional) to mange the tokens for the different environments. Don't commit your environment variable file to Git.
+* Configure your environment variable for the Mapbox access key in Netlify in the _Build & Deploy_ settings.
