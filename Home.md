@@ -13,34 +13,19 @@ Web Map:<br/>
 Wir werden euch eine Einführung in mapbox geben. mapbox kann auf verschiedene Ebenen konfiguriert werden – über die API oder über mapbox Studio, einen Editor. Einen Teil der Aufgabe wird darin bestehen, wie ihr eine Web Map konfiguriert – funktional, aber auch aus Sicht der Story und der Gestaltung. Jede Karte ist eine Abstraktion, ein Auszug aus der Wirklichkeit – welche Aspekte sind für euch wichtig? <br/>
 Es gibt wunderbare Storymaps aus dem Printbereich, Beispiele im Buch A map of the world  oder Mind the map. Wie können uns diese Beispiele für Web Maps inspirieren? Material siehe Illias -> Modulunterlagen, Scans-A-Map-of-the-World<br/><br/>
 
-**Titel:	A Map of the World (updated version)**<br/>
-Untertitel:	The World According to Illustrators and Storytellers<br/>
-Editor:	<br/>
-Antonis Antoniou<br/>
-Robert Klanten<br/>
-Lincoln Dexter<br/>
-ISBN:	978-3-89955-881-4<br/><br/>
-**Titel: Mind the Map: Creative Mapmaking and Cartography**
-Editor:	<br/>
-Antonis Antoniou<br/>
-ISBN-13 : 978-3899555882<br/>
-<br/><br/>
-
-### Themen Trails
+### Sammlung Themen Trails
 * https://www.myswitzerland.com/
 * https://www.outdooractive.com
 * https://www.komoot.com/guide/22467/hiking-around-emmen
 * https://meter-magazin.ch/ch/architektur/18936-architekturwandern
 * https://rotpunktverlag.ch/buecher/mordsspaziergange
-* http://heimatschutz.ch/index.php?id=733
 * http://schweizmobil.ch/ , https://www.schweizmobil.ch/en/wanderland/routes/etappe-01351.html
 * http://www.zurichvitaparcours.ch/
 
 ### GPX Tracker
 * https://retrace.mobi/
 
-
-### Tools
+### Sammlung Tools
 * https://docs.mapbox.com/
 * https://github.com/w3reality/three-geo  (3D)
 * https://mappa.js.org/  (2D)
