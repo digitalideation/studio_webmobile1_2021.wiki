@@ -2,7 +2,7 @@
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki">Start</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Web-Maps">Web Maps</a>
    
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Intro-mapbox">Styling Mapbox</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Intro-mapbox">Intro Mapbox</a></li>
       <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Mapbox-Studio-Add-Data">Mapbox Studio add Data</a></li>
     
