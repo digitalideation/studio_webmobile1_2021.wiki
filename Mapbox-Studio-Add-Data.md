@@ -23,7 +23,8 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 Ein Dataset ist eine bearbeitbare Sammlung von GeoJSON-Features. Ihr könnt den Dataset-Editor von Mapbox Studio oder die Datasets-API, um Datasets zu erstellen und zu bearbeiten. Dabei könnt ihr selber zeichnen oder bestehende Sets importieren -> Datasets müssen in Tilesets exportiert werden, um im Stileditor gestaltet werden zu können.
 
 ## Übung Dataset erstellen
-* Importiere einen Auszug aus dem Baumkataster der Stadt Zürich als GeoJSON (*). Nach dem Import kannst du jeden Punkt untersuchen und sehen, was dazu erfasst ist, z.Bsp. Pflanzjahr und Kronendurchmesser.
+* Importiere einen Auszug aus dem Baumkataster der Stadt Zürich als GeoJSON (*). File: https://github.com/digitalideation/studio_webmobile1_2021/blob/main/mapbox-standalone-examples/assets/gsz.baumkataster_baumstandorte.json <br/>
+Nach dem Import kannst du jeden Punkt untersuchen und sehen, was dazu erfasst ist, z.Bsp. Pflanzjahr und Kronendurchmesser. 
 * Aus dem Dataset machst du ein Tileset, Neues Tileset erstellen -> Create from Dataset
 * Erstelle einen neuen Blank Stil und eine neue Ebene, wähle die Bäume als Source
 * Gehe auf Stil und wähle 'Stile across Data range' um die Grösse der Punkte abhängig vom Kronendurchmesser zu machen
