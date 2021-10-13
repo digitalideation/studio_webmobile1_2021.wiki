@@ -23,7 +23,7 @@ document.body.appendChild(para);
 Zusammengefasst: über JavaScript könnt ihr einzelne Teile oder das gesamte DOM verändern. <br/>
 **-> Wieso ist das interessant?**
 ## HTTP Kommunikation
- ![HTTP](../wiki/assets/saps/http_1.jpg) 
+ ![HTTP](../wiki/assets/saps/http_1.jpg) <br/><br/>
  Ihr könnt die HTTP Kommunikation mit den Developer Tools untersuchen.
  ### Kurzübung
  Öffne im Chrome Browser einen neuen Tab oder ein neues Fenster. Öffne die Developer Tools und wähle den Tab 'Network'. Stelle sicher, dass die Record Funktion aktiviert ist. Dann gibst du als URL https://www.hslu.ch ein und schaust dir die Aufzeichnungen an. Wieviele Requests werden geschickt, wieviele MB geladen? Welche Datei dauert am längsten? Was wurde aus dem Cache geladen? Dann kannst du die Aufzeichnungen löschen und einen Menüpunkt anklicken. Du siehst, wie jeder Link neue Request schickt, die vom Server beantwortet werden.
@@ -31,10 +31,10 @@ Zusammengefasst: über JavaScript könnt ihr einzelne Teile oder das gesamte DOM
 
 ## Vue.js
 Vue.js ist ein JavaScript-Frameworks für SPAs (andere Möglichkeiten wären React.js oder Angular.js).
-Typischerweise wird bei einem SPA initial eine einzelne HTML Page (und das Vue.js Bundle mit allen benötigten Ressourcen) an den Browser geschickt. Weitere Klicks und Seitenwechsel werden durch Vue.js abgefangen und über Austausch der entsprechenden Elemente bedient. Das führt zu einem viel schnelleren und flüssigeren Experience, die Web Applikation fühlt sich tendenziell eher wie Software an. 
+Typischerweise wird bei einem SPA initial eine einzelne HTML Page (und das Vue.js Bundle mit allen benötigten Ressourcen) an den Browser geschickt. Weitere Klicks und Seitenwechsel werden durch Vue.js abgefangen und über Austausch der entsprechenden Elemente bedient. Das führt zu einem viel schnelleren und flüssigeren Experience, die Web Applikation fühlt sich tendenziell eher wie Software an. <br/>
  ![HTTP Vue](../wiki/assets/saps/http_2.jpg)<br/>
- ![HTTP Vue](../wiki/assets/saps/http_3.jpg)
+ ![HTTP Vue](../wiki/assets/saps/http_3.jpg)<br/><br/>
  Der erste Request löst die folgenden Responses aus:
- Der zweite Klick löst keinen Request mehr an den Server aus, da er von Vue.js gehandhabt wird.
+ Der zweite Klick löst keinen Request mehr an den Server aus, da er von Vue.js gehandhabt wird.<br/>
  ![HTTP Vue first Request](../wiki/assets/saps/vue-first.png)<br/>
- ![HTTP Vue Routing](../wiki/assets/saps/vue-second.png)
+ ![HTTP Vue Routing](../wiki/assets/saps/vue-second.png)<br/>
