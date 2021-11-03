@@ -16,7 +16,9 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 * Linie als Typ wählen (der Standard ist Füllung)
 * Zu Stil wechseln und Stil bearbeiten (Farbe, Blur, Strichdicke etc.)
 <br/>
-
+Code Beispiele zu GPX
+* [Track über Stil einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob//master/mapbox-standalone-examples/exp-5.html)
+* [Track als Daten aus File einlesen und einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob/master/mapbox-standalone-examples/exp-6.html)
 
 
 # Dataset
@@ -38,9 +40,7 @@ https://www.stadt-zuerich.ch/geodaten/download/Baumkataster?format=10009
 
 Mehr GeoJSON findest du hier:
 * https://opendata.swiss/de/group/geography/?res_format=JSON
-Code Beispiele 
-* [Track über Stil einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob//master/mapbox-standalone-examples/exp-5.html)
-* [Track als Daten aus File einlesen und einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob/master/mapbox-standalone-examples/exp-6.html)
+
 * ein Tutorial, wie du das GeoJSON über die API einbinden könntest und Labels über hover anzeigen, findest du hier: https://docs.mapbox.com/help/tutorials/create-interactive-hover-effects-with-mapbox-gl-js/
 
 ***
