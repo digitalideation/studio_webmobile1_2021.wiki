@@ -1,14 +1,10 @@
-<a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki">Briefing</a><br/>
+<a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki">Projektbriefing</a><br/><br/>
 Mapbox
 <ul>
-
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Web-Maps">Mini Intro Web Maps</a></li>
-   
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Web-Maps">Mini Intro Web Maps</a></li> 
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Intro-mapbox">Intro Mapbox</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Mapbox-Studio-Add-Data">Mapbox Studio add Data</a></li>
       <li><a href="https://github.com/digitalideation/studio_webmobile1_2021/wiki/Georeference-custom-imagery">Georeference custom imagery</a></li>
-
-
 </ul>   
 Contentful
 <ul>

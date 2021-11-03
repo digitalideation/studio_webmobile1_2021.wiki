@@ -34,7 +34,7 @@ Vue.js ist ein JavaScript-Frameworks für SPAs (andere Möglichkeiten wären Rea
 Typischerweise wird bei einem SPA initial eine einzelne HTML Page (und das Vue.js Bundle mit allen benötigten Ressourcen) an den Browser geschickt. Weitere Klicks und Seitenwechsel werden durch Vue.js abgefangen und über Austausch der entsprechenden Elemente bedient. Das führt zu einem viel schnelleren und flüssigeren Experience, die Web Applikation fühlt sich tendenziell eher wie Software an. <br/>
  ![HTTP Vue](../wiki/assets/saps/http_2.jpg)<br/>
  ![HTTP Vue](../wiki/assets/saps/http_3.jpg)<br/><br/>
- Der erste Request löst die folgenden Responses aus:
- Der zweite Klick löst keinen Request mehr an den Server aus, da er von Vue.js gehandhabt wird.<br/>
+ Der erste Request löst die folgenden Responses aus (Bild 1).
+ Der zweite Klick löst keinen Request mehr an den Server aus, da er von Vue.js gehandhabt wird (Bild 2).<br/>
  ![HTTP Vue first Request](../wiki/assets/saps/vue-first.png)<br/>
  ![HTTP Vue Routing](../wiki/assets/saps/vue-second.png)<br/>
