@@ -8,7 +8,7 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 
 ## Übung GPX Track über Mapbox Studio hochladen
 * Neues Tileset erstellen
-* Lade deinen gpx-Track hoch
+* Lade einen gpx-Track hoch Bsp.: https://raw.githubusercontent.com/digitalideation/studio_webmobile1_2021/main/mapbox-standalone-examples/assets/Monstein.gpx
 * Spur in Stil einbetten:
 * Gehe zu Stil oder erstelle einen Stil
 * Neue Ebene hinzufügen
@@ -17,7 +17,8 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 * Zu Stil wechseln und Stil bearbeiten (Farbe, Blur, Strichdicke etc.)
 <br/>
 Code Beispiele zu GPX
-* [Track über Stil einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob//master/mapbox-standalone-examples/exp-5.html)
+* [Track über Stil einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob//master/
+mapbox-standalone-examples/exp-5.html)
 * [Track als Daten aus File einlesen und einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob/master/mapbox-standalone-examples/exp-6.html)
 
 
