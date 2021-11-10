@@ -21,6 +21,7 @@ Code Beispiele zu GPX
 mapbox-standalone-examples/exp-5.html)
 * [Track als Daten aus File einlesen und einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob/master/mapbox-standalone-examples/exp-6.html)
 
+Videotutorial: https://www.loom.com/embed/09b000d7e6d34563ab3b72417c009213
 
 # Dataset
 Ein Dataset ist eine bearbeitbare Sammlung von GeoJSON-Features. Ihr könnt den Dataset-Editor von Mapbox Studio oder die Datasets-API, um Datasets zu erstellen und zu bearbeiten. Dabei könnt ihr selber zeichnen oder bestehende Sets importieren -> Datasets müssen in Tilesets exportiert werden, um im Stileditor gestaltet werden zu können.
