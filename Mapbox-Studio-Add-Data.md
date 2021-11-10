@@ -45,6 +45,7 @@ Mehr GeoJSON findest du hier:
 
 * ein Tutorial, wie du das GeoJSON über die API einbinden könntest und Labels über hover anzeigen, findest du hier: https://docs.mapbox.com/help/tutorials/create-interactive-hover-effects-with-mapbox-gl-js/
 
+Videotutorial: https://www.loom.com/share/4566e85d5a0b4834afb8371976f78a4c
 ***
 
 ## Custom Markers
