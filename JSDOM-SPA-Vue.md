@@ -1,5 +1,12 @@
+#  static web page
+https://en.wikipedia.org/wiki/Static_web_page
+
+# dynamic web page
+https://en.wikipedia.org/wiki/Dynamic_web_page
+
+
 #  Eine Einführung in die Prinzipien einer Single Page Application (SPA) (Designer)
-<i>Als Single-Page-Webanwendung (englisch single-page application, kurz SPA) oder Einzelseiten-Webanwendung wird eine Webanwendung bezeichnet, die aus einem einzigen HTML-Dokument besteht und deren Inhalte dynamisch nachgeladen werden. Diese Art von Web-Architektur steht im Gegensatz zu klassischen Webanwendungen, die aus mehreren, untereinander verlinkten HTML-Dokumenten bestehen. Hierdurch wird allerdings die Grundlage geschaffen, eine Webanwendung in Form einer Rich-Client- bzw. Fat-Client-Verteilung zu entwickeln. Eine verstärkte clientseitige Ausführung der Webanwendung ermöglicht eine Reduzierung der Serverlast sowie die Umsetzung von selbstständigen Webclients, die beispielsweise eine Offline-Unterstützung anbieten.</i><br/>
+<i>Als Single-Page-Webanwendung (englisch single-page application, kurz SPA) oder Einzelseiten-Webanwendung wird eine Webanwendung bezeichnet, die aus einem einzigen HTML-Dokument besteht und deren Inhalte dynamisch nachgeladen werden. </i><br/>
 https://de.wikipedia.org/wiki/Single-Page-Webanwendung <br/>
 
 **-> Was heisst das nun?**<br/>
@@ -21,7 +28,7 @@ para.appendChild(node);
 document.body.appendChild(para);
 </code></pre>
 Zusammengefasst: über JavaScript könnt ihr einzelne Teile oder das gesamte DOM verändern. <br/>
-**-> Wieso ist das interessant?**
+**-> Wieso ist das interessant? Was ist der Unterschied zu dynamic web pages, bei denen der Server das fertige html schickt?**
 ## HTTP Kommunikation
  ![HTTP](../wiki/assets/saps/http_1.jpg) <br/><br/>
  Ihr könnt die HTTP Kommunikation mit den Developer Tools untersuchen.
