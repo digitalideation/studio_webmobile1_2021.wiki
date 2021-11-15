@@ -1,16 +1,14 @@
-#  static web page
+#  Static web page
 https://en.wikipedia.org/wiki/Static_web_page
 
-# dynamic web page
-https://en.wikipedia.org/wiki/Dynamic_web_page
+# Dynamic web page
+https://en.wikipedia.org/wiki/Dynamic_web_page <br/>
+Eine serverseitige dynamische Webseite ist eine Webseite, deren Aufbau von einem Anwendungsserver gesteuert wird, der serverseitige Skripte (Bsp. php) verarbeitet. Die Werte aus der Datenbank werden in ein Template eingesetzt und der Server liefert dem Browser das fertige HTML. 
+Viele bekannte CMS wie WordPress, Drupal, Squarespace etc. benutzen diese Technologie. 
+Vorteil: Trennung von Layout und Inhalt, Änderungen können auch von Redaktoren vollzogen werden, die kein HTML können.<br/><br/>
+Im Unterschied zu serverseitigen dynamischen Webseites wird bei clientseitigen dynamische Webseites die Site mithilfe von JavaScript verarbeitet, das im Browser ausgeführt wird, während sie geladen wird. JavaScript kann mit der Seite über das Document Object Model (DOM) interagieren, um den Seitenstatus abzufragen und zu ändern.
 
-
-#  Eine Einführung in die Prinzipien einer Single Page Application (SPA) (Designer)
-<i>Als Single-Page-Webanwendung (englisch single-page application, kurz SPA) oder Einzelseiten-Webanwendung wird eine Webanwendung bezeichnet, die aus einem einzigen HTML-Dokument besteht und deren Inhalte dynamisch nachgeladen werden. </i><br/>
-https://de.wikipedia.org/wiki/Single-Page-Webanwendung <br/>
-
-**-> Was heisst das nun?**<br/>
-
+# Clientseitige dynamic web page
 ## Javascript und DOM Manipulation
 Bei Gordan hattet ihr eine Einführung in JavaScript (https://tube.switch.ch/videos/9e9fa165). Da habt ihr auch angeschaut, wie man mit JavaScript auf das Document Object Model (kurz: DOM) zugreifen und es manipulieren kann. 
 Das DOM stellt den ganzen Baum der HTML Seite dar https://www.w3schools.com/js/js_htmldom.asp.
@@ -28,7 +26,12 @@ para.appendChild(node);
 document.body.appendChild(para);
 </code></pre>
 Zusammengefasst: über JavaScript könnt ihr einzelne Teile oder das gesamte DOM verändern. <br/>
-**-> Wieso ist das interessant? Was ist der Unterschied zu dynamic web pages, bei denen der Server das fertige html schickt?**
+
+## Trennung von Layout und Inhalt
+Wie bei einer serverseitigen dynamischen Webseite, kann auch bei einer clientseitigen dynamischen Webseite Layout und Inhalt (Daten) getrennt werden. Ein einfaches Beispiel zum Download findet ihr hier: https://github.com/digitalideation/studio_webmobile1_2021/tree/main/vue-cdn. 
+
+
+# Routing
 ## HTTP Kommunikation
  ![HTTP](../wiki/assets/saps/http_1.jpg) <br/><br/>
  Ihr könnt die HTTP Kommunikation mit den Developer Tools untersuchen.
