@@ -3,6 +3,10 @@ We use [Netlify](https://www.netlify.com/) to make our website public on the int
 ![Deployment](../wiki/assets/deployment.png)
 
 # Your task
+## Push your project to Github
+* Create a new project on Github.
+* Follow the instruction on Github to push your project to Github.
+
 
 ## Setup your project for continuous deployment with Netlify
 * Create an account. 
